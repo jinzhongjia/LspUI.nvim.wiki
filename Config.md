@@ -4,7 +4,7 @@ So, every module can be disabled by config, configuration can be modified in rea
 
 **Basic config**
 
-```
+```lua
 local LspUI = require("LspUI")
 LspUI.setup()
 ```
