@@ -2,6 +2,8 @@ This is for plugin developer!
 
 `LspUI.nvim` provides an interface for plug-in developers to register `code action` by themselves
 
+The registration parameters are `name` and `callback`, callback will be called when request `code action` and `lightbulb`, callback should return a array of `{title:string,action:function}`
+
 ```lua
 local LspUI_register = require("LspUI.code_action.register")
 
