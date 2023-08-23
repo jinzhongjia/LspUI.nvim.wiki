@@ -1,4 +1,4 @@
-## 📦 Installation
+## Installation
 
 - Requires neovim `nightly`
 
