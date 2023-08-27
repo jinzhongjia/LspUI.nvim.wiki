@@ -23,6 +23,14 @@ vim.keymap.set("n", "<leader>ca", lsp_ui.api.code_action, { desc = "LSP Code Act
 
 ```
 
+Or you can use:
+
+```lua
+vim.keymap.set("n", "K", "<cmd>LspUI hover<CR>", { desc = "LSP Hover" })
+vim.keymap.set("n", "<leader>ca", "<cmd>LspUI code_action<CR>", { desc = "LSP Code Action" })
+--- ...etc.
+```
+
 ---
 
 You can also change the settings of any LspUI module at any time after initialization. For example:
@@ -40,6 +48,7 @@ lsp_ui_config.diagnostic_setup(...)
 lsp_ui_config.hover_setup(...)
 lsp_ui_config.lightbulb_setup(...)
 lsp_ui_config.rename_setup(...)
+-- more you need to read file: config.lua
 ```
 
 ---
@@ -74,6 +83,7 @@ local default_code_action_config = {
 	enable = true,
 	command_enable = true,
 	gitsigns = true, -- this will support gitsigns code actions, if you install gitsigns
+	-- keybind support number keybind emmit code action
 	key_binding = {
 		exec = "<cr>",
 		prev = "k",
@@ -92,11 +102,17 @@ local default_diagnostic_config = {
 local default_hover_config = {
 	enable = true,
 	command_enable = true,
+	-- these keybind only works when there are multiple hovers
 	key_binding = {
 		prev = "p",
 		next = "n",
 		quit = "q",
 	},
+}
+
+--- @type LspUI_inlay_hint_config
+local default_inlay_hint_config = {
+    enable = true,
 }
 
 -- for definition, type_definition, declaration, implementation, reference
@@ -154,6 +170,7 @@ local default_config = {
     code_action = default_code_action_config,
     diagnostic = default_diagnostic_config,
     hover = default_hover_config,
+    inlay_hint = default_inlay_hint_config,
     definition = default_definition_config,
     type_definition = default_type_definition_config,
     declaration = default_declaration_config,
