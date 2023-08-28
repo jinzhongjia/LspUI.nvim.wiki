@@ -149,6 +149,7 @@ local default_reference_config = {
 }
 
 --- @type LspUI_pos_keybind_config
+-- keybind for definition, type definition, reference, declaration, implemantation
 local default_pos_keybind_config = {
     main = {
         back = "<leader>l", -- back to secondary view
