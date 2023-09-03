@@ -11,28 +11,6 @@ LspUI.setup()
 
 ---
 
-To use bind a key with the lua api, use `require("LspUI").api`, for example:
-
-```lua
-local lsp_ui = require("LspUI").api
-
-vim.keymap.set("n", "K", lsp_ui.api.hover, { desc = "LSP Hover" })
-vim.keymap.set("n", "<leader>ca", lsp_ui.api.code_action, { desc = "LSP Code Action" })
--- ...etc.
--- see more in api.lua
-
-```
-
-Or you can use:
-
-```lua
-vim.keymap.set("n", "K", "<cmd>LspUI hover<CR>", { desc = "LSP Hover" })
-vim.keymap.set("n", "<leader>ca", "<cmd>LspUI code_action<CR>", { desc = "LSP Code Action" })
---- ...etc.
-```
-
----
-
 You can also change the settings of any LspUI module at any time after initialization. For example:
 
 ```lua
