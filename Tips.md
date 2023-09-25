@@ -15,3 +15,21 @@ when you use `definition`, `lua_ls` will return you two positions, one is `M.set
 when you use `type_definition`, `lua_ls` will only return you one position, it is `function(config)`
 
 ---
+
+## Inlay Hint filter
+
+you can choose the filetypes which enable inlay_hint,like this:
+
+```lua
+local LspUI = require("LspUI")
+
+LspUI.setup({
+    inlay_hint = {
+        filter = {
+            blacklist = { "zig" },
+            -- you also can use white list
+            -- whitelist = { "lua" }, 
+        },
+    },
+})
+```
