@@ -29,4 +29,5 @@ Command:
 -   `LspUI declaration`: Open the declaration
 -   `LspUI reference`: Open the reference
 -   `LspUI implementation`: Open the implementation
+-   `LspUI inlay_hint`: Quickly open or close inlay hint
 
