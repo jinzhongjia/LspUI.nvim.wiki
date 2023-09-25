@@ -91,6 +91,11 @@ local default_hover_config = {
 --- @type LspUI_inlay_hint_config
 local default_inlay_hint_config = {
     enable = true,
+    command_enable = true,
+    filter = {
+        whitelist = {},
+        blacklist = {},
+    },
 }
 
 -- for definition, type_definition, declaration, implementation, reference
