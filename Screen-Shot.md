@@ -30,3 +30,7 @@
 
 ![implementation](https://github.com/jinzhongjia/LspUI.nvim/assets/41784264/52aa53e0-138a-4e2f-aa89-1bc11a304f84)
 
+## Inlay Hint
+
+![inlay_hint](https://github.com/jinzhongjia/LspUI.nvim/assets/41784264/f8d90bc0-0118-4df8-8fb3-b3d2b222d7ed)
+
