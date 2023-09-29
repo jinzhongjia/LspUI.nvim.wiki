@@ -140,6 +140,9 @@ local default_pos_keybind_config = {
     },
     secondary = {
         jump = "o", -- jump to code location
+        jump_split = "sh", -- jump and split to code location
+        jump_vsplit = "sv", -- jump and vsplit to code location
+        jump_tab = "t", -- jump and tabedit to code location
         quit = "q", -- close main and secondary veiw
         hide_main = "<leader>h", -- hide main view
         enter = "<leader>l", -- enter into main view
