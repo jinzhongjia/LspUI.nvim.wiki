@@ -135,19 +135,22 @@ local default_reference_config = {
 -- keybind for definition, type definition, reference, declaration, implemantation
 local default_pos_keybind_config = {
     main = {
-        back = "<leader>l", -- back to secondary view
-        hide_secondary = "<leader>h", -- hide secondary view
+        back = "<leader>l",
+        hide_secondary = "<leader>h",
     },
     secondary = {
-        jump = "o", -- jump to code location
-        jump_split = "sh", -- jump and split to code location
-        jump_vsplit = "sv", -- jump and vsplit to code location
-        jump_tab = "t", -- jump and tabedit to code location
-        quit = "q", -- close main and secondary veiw
-        hide_main = "<leader>h", -- hide main view
-        enter = "<leader>l", -- enter into main view
+        jump = "o",
+        jump_split = "sh",
+        jump_vsplit = "sv",
+        jump_tab = "t",
+        quit = "q",
+        hide_main = "<leader>h",
+        fold_all = "w",
+        expand_all = "e",
+        enter = "<leader>l",
     },
 }
+
 
 -- default config
 --- @type LspUI_config
