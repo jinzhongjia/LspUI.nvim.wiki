@@ -159,6 +159,16 @@ local default_pos_keybind_config = {
     transparency = default_transparency,
 }
 
+--- @type LspUI_signature
+local default_signature_config = {
+    enable = false, -- default is disabled
+    icon = "✨", -- icon for
+    color = { -- color for virtual text 
+        fg = "#FF8C00",
+        bg = nil,
+    },
+    debounce = 300, -- debounce delay time
+}
 
 -- default config
 --- @type LspUI_config
@@ -175,6 +185,7 @@ local default_config = {
     implementation = default_implementation_config,
     reference = default_reference_config,
     pos_keybind = default_pos_keybind_config,
+    signature = default_signature_config,
 }
 
 ```
