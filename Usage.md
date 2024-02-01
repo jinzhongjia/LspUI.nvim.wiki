@@ -1,10 +1,10 @@
 To use bind a key with the lua api, use `require("LspUI").api`, for example:
 
 ```lua
-local lsp_ui = require("LspUI").api
+local LspUI_api = require("LspUI").api
 
-vim.keymap.set("n", "K", lsp_ui.api.hover, { desc = "LSP Hover" })
-vim.keymap.set("n", "<leader>ca", lsp_ui.api.code_action, { desc = "LSP Code Action" })
+vim.keymap.set("n", "K", LspUI_api.hover, { desc = "LSP Hover" })
+vim.keymap.set("n", "<leader>ca", LspUI_api.code_action, { desc = "LSP Code Action" })
 -- ...etc.
 -- see more in api.lua
 ```
