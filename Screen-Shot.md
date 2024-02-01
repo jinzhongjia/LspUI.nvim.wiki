@@ -34,3 +34,6 @@
 
 ![inlay_hint](https://github.com/jinzhongjia/LspUI.nvim/assets/41784264/f8d90bc0-0118-4df8-8fb3-b3d2b222d7ed)
 
+## Signature
+
+![signature](https://github.com/jinzhongjia/LspUI.nvim/assets/41784264/63c1567a-c555-4a6a-8732-ae7b4e393e57)
