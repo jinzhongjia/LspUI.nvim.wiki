@@ -71,3 +71,14 @@ lualine.setup({
     },
 })
 ```
+
+## Filetypes
+
+- For code action: `LspUI-code_action`
+- For rename: `LspUI-rename`
+- For diagnostic: `LspUI-diagnostic`
+- For definition: `LspUI-definition`
+- For type definition: `LspUI-type_definition`
+- For declaration: `LspUI-declaration`
+- For reference: `LspUI-reference`
+- For implementation: `LspUI-implementation`
