@@ -31,3 +31,16 @@ Command:
 -   `LspUI implementation`: Open the implementation
 -   `LspUI inlay_hint`: Quickly open or close inlay hint
 
+For `api.definition`, `api.type_definition`, `api.declaration`, `api.reference`, `api.implementation`, you can pass a callback funcaion to it, just like this:
+
+> language server `lua_ls` can identify type declarations about data
+
+```lua
+LspUI.api.definition(function(data)
+    if data then
+        print("data",vim.inspect(data))
+    else
+        print("no data")
+    end
+end)
+```
